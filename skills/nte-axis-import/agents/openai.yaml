@@ -1,0 +1,4 @@
+interface:
+  display_name: "异环排轴导入 ok-nte"
+  short_description: "将战力云的单队或双队排轴导入 ok-nte 并核对实际出招日志"
+  default_prompt: "请用 $nte-axis-import 检查我的战力云排轴，按游戏站位生成 ok-nte 方案并验证。"
