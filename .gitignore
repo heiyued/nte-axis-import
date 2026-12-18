@@ -1,0 +1,11 @@
+# Keep local exports, backups, captures and logs out of this repository.
+*
+!*/
+!/.gitignore
+!/README.md
+!/skills/nte-axis-import/SKILL.md
+!/skills/nte-axis-import/agents/openai.yaml
+!/skills/nte-axis-import/scripts/axis.py
+!/skills/nte-axis-import/scripts/_axis.py
+!/skills/nte-axis-import/scripts/check_log.py
+!/tests/test_axis.py
